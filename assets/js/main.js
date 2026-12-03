@@ -5,8 +5,8 @@
 
   /* ===== CONFIGURAÇÃO ===== */
   // Cole aqui o ID de medição do GA4 (formato G-XXXXXXXXXX). Enquanto estiver como placeholder, NENHUM script de medição é carregado.
-  var GA_ID = 'G-XXXXXXXXXX';
-  var CONSENT_KEY = 'tx_cookie_consent_v1';
+    var GA_ID = 'G-0LVV8KP7D4';
+   var CONSENT_KEY = 'tx_cookie_consent_v1';
 
   function store(k, v) { try { if (v === undefined) { return localStorage.getItem(k); } localStorage.setItem(k, v); } catch (e) { return null; } }
   function $(s, r) { return (r || document).querySelector(s); }
